@@ -31,4 +31,4 @@ The dataset includes features such as:
 ## 🚀 How to Run
 1. Clone this repository:
    ```bash
-   git clone https://github.com/your-username/HeartDiseasePrediction.git
+   git clone https://github.com/SufwanAmir/Heart-Disease-Prediction-ML.git
